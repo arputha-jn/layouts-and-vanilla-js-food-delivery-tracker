@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Food Delivery Tracker</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <h1>SwiftBite Delivery Tracker</h1>
+    <p id="perf-metrics" aria-live="polite">Initializing 25,000 orders...</p>
+  </header>
+
+  <main class="dashboard-layout">
+    <section class="controls-bar" aria-label="Order Filters">
+      <input type="search" id="search-input" placeholder="Search order ID, restaurant, or customer..." />
+      <select id="status-filter" aria-label="Filter by delivery status">
+        <option value="ALL">All Statuses</option>
+        <option value="PREPARING">Preparing</option>
+        <option value="IN_TRANSIT">In Transit</option>
+        <option value="DELIVERED">Delivered</option>
+      </select>
+    </section>
+
+    <section class="stats-grid" aria-label="Live Delivery Summary">
+      <article class="stat-card"><h2>Total Orders</h2><p id="stat-total">0</p></article>
+      <article class="stat-card"><h2>In Transit</h2><p id="stat-transit">0</p></article>
+      <article class="stat-card"><h2>Delivered</h2><p id="stat-delivered">0</p></article>
+    </section>
+
+    <section class="orders-container" aria-label="Order Feed">
+      <div id="orders-grid" class="orders-grid"></div>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
